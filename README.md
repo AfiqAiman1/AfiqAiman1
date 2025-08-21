@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Afiq 👋  
 
-<!--
-**AfiqAiman1/AfiqAiman1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Bachelor of Information Technology (Hons)  
+💻 Passionate about **Web Development, System Development, IoT, and Cybersecurity**  
+🚀 Skilled in **Python, C++, JavaScript, HTML, CSS, MySQL** 
+📫 Reach me at: [Email](mohdafiqaiman43@gmail.com)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+Here are some of the projects I’ve worked on:
+
+- [Visitor Management System (IoT)](https://github.com/AfiqAiman1/visitor-management-system)   
+- [Personal Portfolio Website](https://github.com/AfiqAiman1/portfolio-website)
+- 
+---
+
+## 🛠️ Tech Stack
+- **Languages:** Python, C++, JavaScript, HTML, CSS, SQL  
+- **Frameworks & Tools:** Node.js, Express, MySQL, Arduino, ESP8266, Git  
+- **Other Interests:** IoT Systems, Cybersecurity, Cloud Computing
+
+- ---
+
+✨ *Always learning, building, and exploring new technologies.*  
