@@ -12,7 +12,8 @@ Here are some of the projects I’ve worked on:
 
 - [Visitor Management System (IoT)](https://github.com/AfiqAiman1/visitor-management-system)   
 - [Personal Portfolio Website](https://github.com/AfiqAiman1/portfolio-website)
-- 
+- [Ramadan Buffet Booking and Management System](https://github.com/AfiqAiman1/Ramadan-Booking-and-Management-System)
+- [Wedding Invitation card](https://github.com/AfiqAiman1/-Wedding-invitation-card)
 ---
 
 ## 🛠️ Tech Stack
